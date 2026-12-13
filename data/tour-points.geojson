@@ -3,7 +3,13 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1099,
+          49.2734
+        ]
+      },
       "properties": {
         "id": "1",
         "name": "False Creek Neighbourhood Energy Utility",
@@ -13,20 +19,19 @@
         "date": "26-Apr",
         "summary": "District energy system using sewer heat recovery to supply low-carbon heating to Vancouver buildings.",
         "story_url": "https://cleanenergybuildout.ca/from-wastewater-to-warmth/",
-        "photo_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/04/dsc04492-scaled-scaled-scaled-scaled.jpg",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1153",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/03/dsc04529-1-scaled-scaled-scaled-scaled-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.1099,
-          49.2734
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.911,
+          49.2037
+        ]
+      },
       "properties": {
         "id": "2",
         "name": "Consolidated Biofuels",
@@ -38,18 +43,17 @@
         "story_url": "https://cleanenergybuildout.ca/consolidated-biofuels-sets-the-bar-for-biodiesel-in-canada/",
         "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1348",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/05/dsc05810-scaled-2048x1365.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.911,
-          49.2037
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0428,
+          49.2825
+        ]
+      },
       "properties": {
         "id": "3",
         "name": "Freedom Mobile Arch",
@@ -57,22 +61,21 @@
         "status": "visited",
         "type": "site",
         "date": "15-Apr",
-        "summary": "All-electric mass timber amphitheatre at Vancouver’s PNE, targeting zero-carbon cultural venue performance.",
+        "summary": "All-electric mass timber amphitheatre at Vancouverâ€™s PNE, targeting zero-carbon cultural venue performance.",
         "story_url": "",
         "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1187",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/04/dsc05537-1-scaled-scaled-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.0428,
-          49.2825
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0694,
+          49.2794
+        ]
+      },
       "properties": {
         "id": "4",
         "name": "Chief Leonard George Building",
@@ -84,18 +87,17 @@
         "story_url": "",
         "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1215",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/04/dsc05393-1-scaled-scaled-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.0694,
-          49.2794
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.848128,
+          49.330267
+        ]
+      },
       "properties": {
         "id": "5",
         "name": "L851 Transmission Line",
@@ -107,18 +109,17 @@
         "story_url": "",
         "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1202",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/04/dsc03951-scaled-scaled-scaled-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.848128,
-          49.330267
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0637,
+          49.2668
+        ]
+      },
       "properties": {
         "id": "6",
         "name": "The Hive",
@@ -130,18 +131,17 @@
         "story_url": "",
         "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1165",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/04/dsc05492-1-scaled-scaled-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -123.0637,
-          49.2668
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.285,
+          49.5125
+        ]
+      },
       "properties": {
         "id": "7",
         "name": "Kalesnikoff Mass Timber Facility",
@@ -151,20 +151,19 @@
         "date": "13-May",
         "summary": "Advanced mass timber manufacturing facility producing cross-laminated timber for low-carbon construction.",
         "story_url": "https://cleanenergybuildout.ca/what-moving-up-the-value-chain-looks-like-at-kalesnikoff/",
-        "photo_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/06/dsc06266-scaled.jpg",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1420",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/06/dsc06255-2048x1365.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.285,
-          49.5125
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.471,
+          49.4929
+        ]
+      },
       "properties": {
         "id": "8",
         "name": "Nelson Community Solar Garden",
@@ -176,18 +175,17 @@
         "story_url": "https://cleanenergybuildout.ca/canadas-first-community-solar-garden-offers-lessons-in-local-ownership/",
         "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1613",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/10/dsc06082-scaled-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.471,
-          49.4929
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.624,
+          49.001
+        ]
+      },
       "properties": {
         "id": "9",
         "name": "Waneta Expansion Generating Station",
@@ -199,18 +197,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.624,
-          49.001
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.651496,
+          49.295734
+        ]
+      },
       "properties": {
         "id": "10",
         "name": "The Confluence",
@@ -222,18 +219,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.651496,
-          49.295734
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.096968,
+          51.071522
+        ]
+      },
       "properties": {
         "id": "11",
         "name": "Solar residence",
@@ -245,18 +241,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.096968,
-          51.071522
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.7,
+          50.3
+        ]
+      },
       "properties": {
         "id": "12",
         "name": "Travers Solar",
@@ -266,20 +261,19 @@
         "date": "18-May",
         "summary": "465 MW solar farm near Lomond in Vulcan County, among Canada'ss largest operating solar power projects.",
         "story_url": "https://cleanenergybuildout.ca/travers-solar-more-than-canadas-largest-solar-project/",
-        "photo_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/06/dsc06532-scaled.jpg",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1453",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/06/dsc06499-2048x1365.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.7,
-          50.3
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.1289,
+          51.0773
+        ]
+      },
       "properties": {
         "id": "13",
         "name": "Mackimmie Complex",
@@ -289,20 +283,19 @@
         "date": "17-May",
         "summary": "University of Calgary high-performance redevelopment certified under Canada Green Building Council's Zero Carbon Building standard.",
         "story_url": "",
-        "photo_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/07/dsc06757-hdr-scaled.jpg",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1480",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/07/dsc06757-hdr-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.1289,
-          51.0773
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.7929,
+          50.17255
+        ]
+      },
       "properties": {
         "id": "14",
         "name": "Blackspring Ridge Wind",
@@ -314,18 +307,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.7929,
-          50.17255
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.055467,
+          51.045148
+        ]
+      },
       "properties": {
         "id": "15",
         "name": "Calgary Public Library",
@@ -335,20 +327,19 @@
         "date": "21-May",
         "summary": "Opened in 2018, Calgary’s LEED Gold-certified Central Library combines striking architecture with high-efficiency systems that reduce energy costs by about 26% and indoor water use by 30%.",
         "story_url": "",
-        "photo_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/07/dsc06886-hdr-scaled.jpg",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1496",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/07/dsc06886-hdr-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.055467,
-          51.045148
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.7666,
+          50.4644
+        ]
+      },
       "properties": {
         "id": "16",
         "name": "Cargill Crush Facility",
@@ -360,18 +351,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.7666,
-          50.4644
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.655943,
+          50.487208
+        ]
+      },
       "properties": {
         "id": "17",
         "name": "Conservation House",
@@ -383,18 +373,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.655943,
-          50.487208
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.03179,
+          49.10015
+        ]
+      },
       "properties": {
         "id": "18",
         "name": "Boundary Dam",
@@ -406,18 +395,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -103.03179,
-          49.10015
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.53974,
+          50.018033
+        ]
+      },
       "properties": {
         "id": "19",
         "name": "Bekevar Wind",
@@ -429,18 +417,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.53974,
-          50.018033
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.716746,
+          52.110858
+        ]
+      },
       "properties": {
         "id": "20",
         "name": "Dundonald Solar",
@@ -450,20 +437,19 @@
         "date": "28-May",
         "summary": "Opened in 2026, the 2.8 MW Dundonald Avenue Solar Farm is Saskatoon's first utility-scale solar project, developed by Saskatoon Light & Power. Uniquely located on a strip of land between two highways, its approximately 4,500 solar panels generate enough electricity to power more than 400 homes annually.",
         "story_url": "",
-        "photo_url": "",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1817",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -106.716746,
-          52.110858
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 21,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.6626,
+          52.1323
+        ]
+      },
       "properties": {
         "id": "21",
         "name": "Saskatoon Public Library",
@@ -475,18 +461,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -106.6626,
-          52.1323
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 22,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.99807,
+          49.975033
+        ]
+      },
       "properties": {
         "id": "22",
         "name": "Bipole III",
@@ -498,18 +483,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.99807,
-          49.975033
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 23,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.2387,
+          49.8735
+        ]
+      },
       "properties": {
         "id": "23",
         "name": "The Leaf (Assiniboine Park)",
@@ -521,18 +505,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.2387,
-          49.8735
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 24,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.43,
+          49.97
+        ]
+      },
       "properties": {
         "id": "24",
         "name": "Portage Area Capacity Expansion",
@@ -544,18 +527,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.43,
-          49.97
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 25,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.555,
+          45.936
+        ]
+      },
       "properties": {
         "id": "25",
         "name": "Henvey Inlet",
@@ -567,18 +549,17 @@
         "story_url": "https://cleanenergybuildout.ca/building-wind-power-through-partnership-a-tour-of-canadas-largest-first-nation-wind-energy-partnership/",
         "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1543",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/09/dji_20260811002311_0235_d-scaled-scaled-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.555,
-          45.936
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 26,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.599109,
+          43.518204
+        ]
+      },
       "properties": {
         "id": "26",
         "name": "Ash Grove Cement",
@@ -590,18 +571,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.599109,
-          43.518204
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 27,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.19328,
+          42.912571
+        ]
+      },
       "properties": {
         "id": "27",
         "name": "Generate Upcycle",
@@ -613,18 +593,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.19328,
-          42.912571
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 28,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.571335,
+          48.838412
+        ]
+      },
       "properties": {
         "id": "28",
         "name": "Atikokan ",
@@ -636,18 +615,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -91.571335,
-          48.838412
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 29,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.366217,
+          43.644632
+        ]
+      },
       "properties": {
         "id": "29",
         "name": "Liberlost Place",
@@ -659,18 +637,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.366217,
-          43.644632
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 30,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.133,
+          49.535613
+        ]
+      },
       "properties": {
         "id": "30",
         "name": "Wassigan Transmission line project",
@@ -682,18 +659,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -92.133,
-          49.535613
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 31,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5358581,
+          45.01445
+        ]
+      },
       "properties": {
         "id": "31",
         "name": "Rural Passive House",
@@ -705,18 +681,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.5358581,
-          45.01445
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 32,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.21045,
+          45.59292
+        ]
+      },
       "properties": {
         "id": "32",
         "name": "Appalaches-Maine Interconnection",
@@ -728,18 +703,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.21045,
-          45.59292
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 33,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.083147,
+          46.337125
+        ]
+      },
       "properties": {
         "id": "33",
         "name": "Mont Sainte-Marguerite S.E.C. wind farm",
@@ -751,18 +725,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.083147,
-          46.337125
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 34,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6437,
+          45.4269
+        ]
+      },
       "properties": {
         "id": "34",
         "name": "Taiga Motors Advanced Manufacturing",
@@ -774,18 +747,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.6437,
-          45.4269
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 35,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.432,
+          46.336
+        ]
+      },
       "properties": {
         "id": "35",
         "name": "Becancour Industrial Park",
@@ -797,18 +769,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -72.432,
-          46.336
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 36,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.850861,
+          47.904219
+        ]
+      },
       "properties": {
         "id": "36",
         "name": "Greenergy fuel distribution",
@@ -817,21 +788,20 @@
         "type": "site",
         "date": "02-Jul",
         "summary": "Greenergy’s Belledune fuel distribution hub reactivates a liquid bulk tank farm and pipeline at the Port of Belledune, expanding regional capacity to import, store and distribute biofuels across Atlantic Canada.",
-        "story_url": "",
-        "photo_url": "",
+        "story_url": "https://cleanenergybuildout.ca/greenergy-brings-renewable-fuel-blending-to-belledune-as-part-of-the-ports-industrial-renewal/",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1736",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -65.850861,
-          47.904219
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 37,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.288957,
+          44.898483
+        ]
+      },
       "properties": {
         "id": "37",
         "name": "Benjamin Mills Wind",
@@ -841,20 +811,19 @@
         "date": "21-Jul",
         "summary": "The 33.6-megawatt Benjamins Mill Wind Project in Hants County, Nova Scotia, entered commercial operation in December 2025, adding eight turbines through a partnership between Natural Forces and an agency representing the province’s 13 Mi’kmaq First Nations.",
         "story_url": "",
-        "photo_url": "",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1772",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -64.288957,
-          44.898483
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 38,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.381561,
+          46.489016
+        ]
+      },
       "properties": {
         "id": "38",
         "name": "Anne of Green Gables Visitor Centre",
@@ -866,18 +835,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -63.381561,
-          46.489016
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 39,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.5505,
+          44.7437
+        ]
+      },
       "properties": {
         "id": "39",
         "name": "Waverly battery storage",
@@ -887,20 +855,19 @@
         "date": "05-Jul",
         "summary": "Commissioned in 2026, Nova Scotia Power’s 50-megawatt, four-hour Waverley battery facility stores surplus renewable electricity, strengthens grid reliability and forms part of Atlantic Canada’s largest energy-storage project, developed with equity participation from Nova Scotia’s 13 Mi’kmaq communities.",
         "story_url": "",
-        "photo_url": "",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1826",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -63.5505,
-          44.7437
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 40,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.786366,
+          46.406782
+        ]
+      },
       "properties": {
         "id": "40",
         "name": "Summerside",
@@ -910,20 +877,19 @@
         "date": "04-Jul",
         "summary": "Through its municipally owned utility, Summerside has integrated a 12-megawatt wind farm, 21.6 megawatts of solar, battery storage and AI-enabled grid management, allowing local renewables to supply more than 60% of the city’s electricity.",
         "story_url": "",
-        "photo_url": "",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1787",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -63.786366,
-          46.406782
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 41,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.720719,
+          45.119317
+        ]
+      },
       "properties": {
         "id": "41",
         "name": "Courthouse Hills Farm Biogas",
@@ -935,18 +901,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -63.720719,
-          45.119317
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 42,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.63898,
+          51.364339
+        ]
+      },
       "properties": {
         "id": "42",
         "name": "Labrador - Island Transmisson Link",
@@ -956,20 +921,19 @@
         "date": "17-Jul",
         "summary": "Commissioned in 2023, the 900-megawatt Labrador–Island Link connects Labrador and Newfoundland through 1,100 kilometres of transmission lines, including three 35-kilometre subsea cables, delivering hydroelectricity from Muskrat Falls to Newfoundland.",
         "story_url": "",
-        "photo_url": "",
+        "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1802",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -56.63898,
-          51.364339
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 43,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.875081,
+          49.57177
+        ]
+      },
       "properties": {
         "id": "43",
         "name": "Gros Morne Visitor Centre",
@@ -981,18 +945,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -57.875081,
-          49.57177
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 44,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.99338,
+          47.800929
+        ]
+      },
       "properties": {
         "id": "44",
         "name": "Braya Renewable Fuels Refinery",
@@ -1004,18 +967,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -53.99338,
-          47.800929
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 45,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.230462,
+          60.747885
+        ]
+      },
       "properties": {
         "id": "45",
         "name": "Haeckel Hill - Thay T’äw",
@@ -1027,18 +989,17 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -135.230462,
-          60.747885
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 46,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.697942,
+          53.927074
+        ]
+      },
       "properties": {
         "id": "46",
         "name": "Tidewater renewables",
@@ -1050,18 +1011,17 @@
         "story_url": "https://cleanenergybuildout.ca/a-1-2-billion-investment-in-waiting-tidewater-renewables-prince-george-refinery-looks-to-sustainable-aviation-fuel/",
         "photo_url": "https://cleanenergybuildout.ca/Photo%20Database/#foogallery-532/i:1624",
         "cover_image_url": "https://cleanenergybuildout.ca/wp-content/uploads/2026/10/dsc03098-scaled-scaled-scaled-scaled.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.697942,
-          53.927074
-        ]
       }
     },
     {
       "type": "Feature",
-      "id": 47,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -130.160245,
+          57.557078
+        ]
+      },
       "properties": {
         "id": "47",
         "name": "Northwest transmission line",
@@ -1073,13 +1033,6 @@
         "story_url": "",
         "photo_url": "",
         "cover_image_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -130.160245,
-          57.557078
-        ]
       }
     }
   ]

@@ -23,10 +23,23 @@ const provinceLabelNames = [
 ];
 const provinceLabelPairs = provinceLabelNames.flatMap(([aliases, code]) => [aliases, provinces[code]]);
 const defaultFrenchPlaceName = ["coalesce", ["get", "name_fr"], ["get", "name"], ""];
-const canadianProvinceLabel = ["match", ["coalesce", ["get", "name_en"], ""], ...provinceLabelPairs,
-  ["match", ["coalesce", ["get", "name"], ""], ...provinceLabelPairs,
-    ["match", ["coalesce", ["get", "name_fr"], ""], ...provinceLabelPairs, defaultFrenchPlaceName]]];
-
+const canadianProvinceLabel = [
+  "match", ["get", "iso_3166_2"],
+  "CA-AB", "Alberta",
+  "CA-BC", "Colombie-Britannique",
+  "CA-SK", "Saskatchewan",
+  "CA-MB", "Manitoba",
+  "CA-ON", "Ontario",
+  "CA-QC", "Québec",
+  "CA-NB", "Nouveau-Brunswick",
+  "CA-NS", "Nouvelle-Écosse",
+  "CA-PE", "Île-du-Prince-Édouard",
+  "CA-NL", "Terre-Neuve-et-Labrador",
+  "CA-YT", "Yukon",
+  "CA-NT", "Territoires du Nord-Ouest",
+  "CA-NU", "Nunavut",
+  ["get", "name"]
+];
 // Also normalize dedicated province/state labels inherited from the base style.
 function normalizeBaseProvinceLabels(map) {
   for (const layer of map.getStyle().layers || []) {

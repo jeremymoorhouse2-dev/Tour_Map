@@ -5,6 +5,46 @@ const scriptUrl = document.currentScript.src;
 const sharedPointsUrl = new URL("../data/tour-points.geojson", scriptUrl).href;
 const translationsUrl = new URL("data/translations.json", scriptUrl).href;
 const provinces = { BC: "Colombie-Britannique", AB: "Alberta", SK: "Saskatchewan", MB: "Manitoba", ON: "Ontario", QC: "Québec", NB: "Nouveau-Brunswick", NS: "Nouvelle-Écosse", PE: "Île-du-Prince-Édouard", PEI: "Île-du-Prince-Édouard", NL: "Terre-Neuve-et-Labrador", YT: "Yukon", YK: "Yukon", NT: "Territoires du Nord-Ouest", NU: "Nunavut" };
+// Standard Canadian French labels, independent of Mapbox's translated wording.
+const provinceLabelNames = [
+  [["British Columbia", "Colombie-Britannique", "Province de la Colombie-Britannique"], "BC"],
+  [["Alberta", "Province d'Alberta", "Province d’Alberta", "Province de l'Alberta", "Province de l’Alberta"], "AB"],
+  [["Saskatchewan", "Province de la Saskatchewan"], "SK"],
+  [["Manitoba", "Province du Manitoba"], "MB"],
+  [["Ontario", "Province de l'Ontario", "Province de l’Ontario"], "ON"],
+  [["Quebec", "Québec", "Province de Québec", "Province du Québec"], "QC"],
+  [["New Brunswick", "Nouveau-Brunswick", "Province du Nouveau-Brunswick"], "NB"],
+  [["Nova Scotia", "Nouvelle-Écosse", "Province de la Nouvelle-Écosse"], "NS"],
+  [["Prince Edward Island", "Île-du-Prince-Édouard", "Île du Prince Édouard", "Province de l'Île-du-Prince-Édouard", "Province de l’Île-du-Prince-Édouard"], "PEI"],
+  [["Newfoundland and Labrador", "Newfoundland & Labrador", "Terre-Neuve-et-Labrador", "Province de Terre-Neuve-et-Labrador"], "NL"],
+  [["Yukon", "Yukon Territory", "Territoire du Yukon"], "YT"],
+  [["Northwest Territories", "Territoires du Nord-Ouest"], "NT"],
+  [["Nunavut", "Territoire du Nunavut"], "NU"]
+];
+const provinceLabelPairs = provinceLabelNames.flatMap(([aliases, code]) => [aliases, provinces[code]]);
+const defaultFrenchPlaceName = ["coalesce", ["get", "name_fr"], ["get", "name"], ""];
+const canadianProvinceLabel = ["match", ["coalesce", ["get", "name_en"], ""], ...provinceLabelPairs,
+  ["match", ["coalesce", ["get", "name"], ""], ...provinceLabelPairs,
+    ["match", ["coalesce", ["get", "name_fr"], ""], ...provinceLabelPairs, defaultFrenchPlaceName]]];
+
+// Also normalize dedicated province/state labels inherited from the base style.
+function normalizeBaseProvinceLabels(map) {
+  for (const layer of map.getStyle().layers || []) {
+    if (layer.type !== "symbol" || layer["source-layer"] !== "place_label" ||
+        !/(^|[-_])(state|province|territory)([-_]|$)/i.test(layer.id)) continue;
+    const original = map.getLayoutProperty(layer.id, "text-field");
+    if (original == null) continue;
+    const fallback = typeof original === "string" && original.includes("{") ? defaultFrenchPlaceName : original;
+    try {
+      map.setLayoutProperty(layer.id, "text-field", ["case",
+        ["all", ["==", ["get", "iso_3166_1"], "CA"], ["==", ["get", "class"], "state"]],
+        canadianProvinceLabel, fallback]);
+    } catch (error) {
+      console.warn("Province label override unavailable for", layer.id, error);
+    }
+  }
+}
+
 const statuses = { visited: "Site visité", planned: "Site planifié" };
 const text = value => typeof value === "string" ? value.trim() : "";
 const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
@@ -117,7 +157,7 @@ function addCanadaReferenceLayers(map) {
       ["==", ["get", "class"], "state"]
     ],
     layout: {
-      "text-field": ["coalesce", ["get", "name_fr"], ["get", "name"]],
+      "text-field": canadianProvinceLabel,
       "text-size": 14,
       "text-font": ["DIN Pro Medium", "Arial Unicode MS Regular"]
     },
@@ -185,6 +225,7 @@ map.addControl(new mapboxgl.NavigationControl(), "top-right");
 
 map.on("load", async () => {
   try {
+  normalizeBaseProvinceLabels(map);
   applyCanadaSetup(map);
   addCanadaReferenceLayers(map);
 
